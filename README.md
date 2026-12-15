@@ -15,6 +15,9 @@ Working as a team of data analysts, we analysed membership, engagement, event, a
 - `Technical Report.pdf` — Final analytical methodology, findings, and recommendations (redacted, where necessary, to maintain confidentiality)
 - `Assignment 1 Feedback.pdf` — Feedback from our academic supervisor on our Project Scope and Plan
 - `Assignment 2 Feedback.pdf` — Feedback from our academic supervisor on our Initial Recommendation Pitch
+- `Assignment 3 Feedback.pdf` — Feedback from our academic supervisor on our Final Presentation and Technical Report
+- `Assignment 4 Feedback.pdf` — Feedback from my academic supervisor on my Individual Reflection Piece
+
 
 ---
 
